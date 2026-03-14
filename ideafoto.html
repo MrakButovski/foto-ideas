@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Фотоидеи</title>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial; text-align: center; padding: 20px; }
+        button { font-size: 24px; padding: 10px 20px; margin: 20px; }
+        #idea { font-size: 28px; color: #333; }
+    </style>
+</head>
+<body>
+    <h1>Фотоохота</h1>
+    <button onclick="newIdea()">Дай задание!</button>
+    <div id="idea">Нажми на кнопку</div>
+
+    <script>
+        const ideas = [
+            "Фото с фонарём",
+            "Фото с незнакомцем",
+            "Поза Человека-паука",
+            "Поза агента 007",
+            "Поза статуя свободы",
+            "Поза каратиста",
+            "Поза мыслителя",
+            "Поза танец",
+            "Фото в полный рост",
+            "Фото в прыжке",
+            "Фото со своей тенью",
+            "Фото в отражении",
+            "Фото с едой",
+            "Фото как модель",
+            "Фото лёжа или полулёжа",
+            "Фото с чем-то растущим",
+            "Фото с атрибутом текущего времени года",
+            "Фото в обнимку с чем угодно",
+            "Фото в прыжке",
+            "Фото на другой стороне улицы",
+            "Фото с животным",
+            "Фото на фоне граффити или надписи",
+            "Фото, где вы оба смеётесь",
+            "Фото, где вы держитесь за руки",
+        ];
+
+        function newIdea() {
+            const randomIndex = Math.floor(Math.random() * ideas.length);
+            document.getElementById('idea').innerText = ideas[randomIndex];
+        }
+    </script>
+</body>
+</html>
